@@ -1,0 +1,11 @@
+State,City,Population,Avg_Salary,Year,Salary_Category,Literacy_Rate
+Karnataka,Bengaluru,12300000,95000,2023,High,75.4
+Karnataka,Mysuru,920000,45000,2023,Low,75.4
+Maharashtra,Mumbai,20400000,85000,2023,High,82.3
+Maharashtra,Pune,7200000,75000,2023,High,82.3
+Tamil Nadu,Chennai,11000000,70000,2023,High,80.1
+Tamil Nadu,Coimbatore,1700000,55000,2023,Medium,80.1
+Delhi,New Delhi,11000000,80000,2023,High,86.2
+Delhi,Noida,640000,65000,2023,Medium,86.2
+Uttar Pradesh,Lucknow,3400000,50000,2023,Medium,67.7
+Uttar Pradesh,Kanpur,2900000,48000,2023,Low,67.7
